@@ -1,16 +1,32 @@
-## Hi there 👋
+# Leo Galun
 
-<!--
-**leogalun/leogalun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Senior Web Developer based in Slovenia, EU.
 
-Here are some ideas to get you started:
+I've been developing for the web since 2007, working independently and as part of international development teams.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+My work includes web applications, e-commerce platforms, system integrations, AI-powered applications, and business process automation.
+
+## Areas of expertise
+
+- Frontend and web application development
+- E-commerce and custom CMS solutions
+- API integrations and business process automation
+- AI-powered applications and LLM integrations
+- Mobile application development
+- Web accessibility, performance, and user experience
+
+## Technologies
+
+**Languages:** JavaScript, TypeScript, PHP, SQL, HTML, CSS, SCSS
+
+**Frameworks & Libraries:** React, Vue.js, Next.js, Laravel, Tailwind CSS
+
+**Platforms:** WordPress, WooCommerce, Drupal, Moodle, Shopify
+
+**AI & Automation:** LLM APIs, OpenAI, Claude Code, Codex, n8n, Make
+
+**Tools:** Git, Docker, Vite, Webpack, Figma
+
+## Connect
+
+[Website](https://galun.si) · [LinkedIn](https://www.linkedin.com/in/leo-galun/)
